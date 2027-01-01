@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strong Password &amp; Passphrase Generator — Free &amp; Private | KitSpark</title>
+  <meta name="description" content="Generate cryptographically secure passwords and memorable passphrases in your browser. Custom length, symbols, entropy and crack-time estimate. Nothing leaves your device.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://limbyoungheung.github.io/kit-spark/tools/password-generator/">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="google-adsense-account" content="ca-pub-8891008381559704">
+  <meta property="og:site_name" content="KitSpark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Strong Password &amp; Passphrase Generator — Free &amp; Private | KitSpark">
+  <meta property="og:description" content="Generate cryptographically secure passwords and memorable passphrases in your browser. Custom length, symbols, entropy and crack-time estimate. Nothing leaves your device.">
+  <meta property="og:url" content="https://limbyoungheung.github.io/kit-spark/tools/password-generator/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Strong Password &amp; Passphrase Generator — Free &amp; Private | KitSpark">
+  <meta name="twitter:description" content="Generate cryptographically secure passwords and memorable passphrases in your browser. Custom length, symbols, entropy and crack-time estimate. Nothing leaves your device.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Cpath d='M36 8 16 36h14l-2 20 20-28H34l2-20z' fill='%23fde68a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ks-theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Strong Password & Passphrase Generator", "url": "https://limbyoungheung.github.io/kit-spark/tools/password-generator/", "description": "Generate cryptographically secure passwords and memorable passphrases in your browser. Custom length, symbols, entropy and crack-time estimate. Nothing leaves your device.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (runs in a web browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BH Studio", "url": "https://limbyoungheung.github.io/kit-spark/"}, "featureList": ["Choose Random password or Memorable passphrase.", "Set the length or number of words, and pick the character types or separators you want.", "Click Generate new until you like the result, then press Copy.", "Watch the strength meter and estimated crack time to confirm it is strong enough."]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://limbyoungheung.github.io/kit-spark/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://limbyoungheung.github.io/kit-spark/#tools"}, {"@type": "ListItem", "position": 3, "name": "Password Generator", "item": "https://limbyoungheung.github.io/kit-spark/tools/password-generator/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How random are these passwords?", "acceptedAnswer": {"@type": "Answer", "text": "They come from crypto.getRandomValues(), the browser's cryptographically secure random number generator, with rejection sampling so every character or word is equally likely."}}, {"@type": "Question", "name": "What is entropy and why does it matter?", "acceptedAnswer": {"@type": "Answer", "text": "Entropy (in bits) measures how unpredictable a secret is. Each extra bit doubles the number of guesses an attacker needs; 60+ bits is strong for most accounts and 80+ bits is excellent."}}, {"@type": "Question", "name": "How is the crack-time estimate calculated?", "acceptedAnswer": {"@type": "Answer", "text": "It assumes an offline attacker testing 100 billion guesses per second against the full keyspace and reports the average time (half the keyspace)."}}, {"@type": "Question", "name": "Are generated passwords saved anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. They exist only in this page's memory. The recent list is cleared as soon as you close or reload the tab."}}, {"@type": "Question", "name": "Passphrase or password — which should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Both are strong when generated this way. Passphrases are easier to type and remember; random passwords are shorter for the same strength."}}]}</script>
+</head>
+<body data-tool="password-generator">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../index.html" aria-label="KitSpark home"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../../index.html#tools" aria-current="page">Tools</a>
+      <a href="../../about/index.html">About</a>
+      <a href="../../privacy/index.html">Privacy</a>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch color theme">🌙</button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../../index.html">Home</a><span class="sep">/</span><a href="../../index.html#tools">Tools</a><span class="sep">/</span><span>Password Generator</span>
+  </nav>
+  <div class="tool-head">
+    <div class="title-row">
+      <span class="tool-icon" aria-hidden="true">🔐</span>
+      <h1>Strong Password &amp; Passphrase Generator</h1>
+    </div>
+    <p class="lead">Create strong random passwords or easy-to-remember passphrases with the browser's cryptographic random number generator. Nothing is transmitted, stored or logged — close the tab and it is gone.</p>
+    <span class="privacy-pill">🔒 100% private — runs locally in your browser</span>
+  </div>
+
+  <section class="tool-app" aria-label="Password Generator tool">
+<div class="panel">
+  <div class="toolbar" role="radiogroup" aria-label="Generator mode">
+    <label class="check"><input type="radio" name="pgMode" value="password" checked> Random password</label>
+    <label class="check"><input type="radio" name="pgMode" value="passphrase"> Memorable passphrase</label>
+  </div>
+
+  <div id="pgPasswordPane" class="col">
+    <div class="field">
+      <label for="pgLength">Password length: <span id="pgLengthVal">20</span></label>
+      <input type="range" id="pgLength" min="8" max="64" value="20" step="1">
+    </div>
+    <div class="check-group">
+      <label class="check"><input type="checkbox" id="pgUpper" checked> Uppercase (A–Z)</label>
+      <label class="check"><input type="checkbox" id="pgLower" checked> Lowercase (a–z)</label>
+      <label class="check"><input type="checkbox" id="pgDigits" checked> Digits (0–9)</label>
+      <label class="check"><input type="checkbox" id="pgSymbols" checked> Symbols (!@#$…)</label>
+      <label class="check"><input type="checkbox" id="pgNoAmbiguous"> Exclude ambiguous (Il1O0o)</label>
+    </div>
+  </div>
+
+  <div id="pgPassphrasePane" class="col" hidden>
+    <div class="field">
+      <label for="pgWords">Number of words: <span id="pgWordsVal">4</span></label>
+      <input type="range" id="pgWords" min="3" max="8" value="4" step="1">
+    </div>
+    <div class="toolbar">
+      <label class="label" for="pgSeparator">Separator</label>
+      <select id="pgSeparator" class="w-auto">
+        <option value="-">Hyphen ( - )</option>
+        <option value=".">Dot ( . )</option>
+        <option value="_">Underscore ( _ )</option>
+        <option value="space">Space</option>
+      </select>
+      <label class="check"><input type="checkbox" id="pgCapitalize" checked> Capitalize words</label>
+      <label class="check"><input type="checkbox" id="pgAddNumber" checked> Append a number</label>
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="pgOutput">Your generated secret</label>
+    <div class="pw-output-row">
+      <input type="text" id="pgOutput" class="mono" readonly aria-label="Generated password">
+      <button type="button" class="btn primary" data-copy="#pgOutput">Copy</button>
+    </div>
+  </div>
+  <div id="pgMeter" class="meter" data-level="1"><i></i></div>
+  <div class="meter-label">
+    <span>Strength: <b id="pgStrength">—</b></span>
+    <span id="pgBits"></span>
+  </div>
+  <p class="hint" id="pgCrack"></p>
+  <div id="pgStatus" class="status" role="status" aria-live="polite"></div>
+  <div class="toolbar">
+    <button type="button" id="pgGenerate" class="btn primary">Generate new</button>
+    <span class="hint">Uses <code>crypto.getRandomValues()</code> — cryptographically secure, nothing leaves this tab.</span>
+  </div>
+  <div class="kw-section">
+    <h3>Recent results (cleared when you close this tab)</h3>
+    <ul class="history" id="pgHistory"></ul>
+  </div>
+</div>
+  </section>
+
+  <section class="section">
+    <div class="two-col">
+      <div>
+        <h2>How to use Password Generator</h2>
+        <ol class="steps">
+          <li><span>Choose <strong>Random password</strong> or <strong>Memorable passphrase</strong>.</span></li>
+          <li><span>Set the length or number of words, and pick the character types or separators you want.</span></li>
+          <li><span>Click <strong>Generate new</strong> until you like the result, then press <strong>Copy</strong>.</span></li>
+          <li><span>Watch the strength meter and estimated crack time to confirm it is strong enough.</span></li>
+        </ol>
+      </div>
+      <div>
+        <h2>FAQ</h2>
+        <div class="faq">
+          <details open><summary>How random are these passwords?</summary><p>They come from crypto.getRandomValues(), the browser's cryptographically secure random number generator, with rejection sampling so every character or word is equally likely.</p></details>
+          <details><summary>What is entropy and why does it matter?</summary><p>Entropy (in bits) measures how unpredictable a secret is. Each extra bit doubles the number of guesses an attacker needs; 60+ bits is strong for most accounts and 80+ bits is excellent.</p></details>
+          <details><summary>How is the crack-time estimate calculated?</summary><p>It assumes an offline attacker testing 100 billion guesses per second against the full keyspace and reports the average time (half the keyspace).</p></details>
+          <details><summary>Are generated passwords saved anywhere?</summary><p>No. They exist only in this page's memory. The recent list is cleared as soon as you close or reload the tab.</p></details>
+          <details><summary>Passphrase or password — which should I use?</summary><p>Both are strong when generated this way. Passphrases are easier to type and remember; random passwords are shorter for the same strength.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Related free tools</h2>
+    <div class="related">
+        <a href="../color-contrast-checker/index.html"><span aria-hidden="true">🎨</span>Contrast Checker</a>
+        <a href="../url-base64-encoder/index.html"><span aria-hidden="true">🔗</span>URL &amp; Base64 Encoder</a>
+        <a href="../json-formatter/index.html"><span aria-hidden="true">🧩</span>JSON Formatter</a>
+    </div>
+  </section>
+
+<!-- AdSense slot placeholder (activate only after approval): <ins class="adsbygoogle" data-ad-client="ca-pub-8891008381559704" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins> — the AdSense script is intentionally not loaded in this static build. -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../../index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+        <p>Free, fast, privacy-first browser tools for developers, writers, designers and everyday work. Nothing you type leaves your device.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="../../tools/json-formatter/index.html">JSON Formatter</a></li>
+          <li><a href="../../tools/word-counter/index.html">Word Counter</a></li>
+          <li><a href="../../tools/password-generator/index.html">Password Generator</a></li>
+          <li><a href="../../tools/url-base64-encoder/index.html">URL &amp; Base64 Encoder</a></li>
+          <li><a href="../../tools/regex-tester/index.html">Regex Tester</a></li>
+          <li><a href="../../tools/resume-ats-matcher/index.html">ATS Resume Matcher</a></li>
+          <li><a href="../../tools/timestamp-converter/index.html">Timestamp Converter</a></li>
+          <li><a href="../../tools/case-converter/index.html">Case Converter</a></li>
+          <li><a href="../../tools/color-contrast-checker/index.html">Contrast Checker</a></li>
+          <li><a href="../../tools/markdown-to-html/index.html">Markdown to HTML</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../../about/index.html">About</a></li>
+          <li><a href="../../privacy/index.html">Privacy Policy</a></li>
+          <li><a href="../../terms/index.html">Terms of Use</a></li>
+          <li><a href="../../index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 BH Studio · KitSpark. All tools are free to use, as-is.</span>
+      <span class="badge private"><span class="dot"></span>100% private — runs locally in your browser</span>
+    </div>
+  </div>
+</footer>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>

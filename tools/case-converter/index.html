@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Case Converter — camelCase, snake_case, Title Case | KitSpark</title>
+  <meta name="description" content="Convert text between camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE, Title Case, Sentence case and more — instantly, in your browser.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://limbyoungheung.github.io/kit-spark/tools/case-converter/">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="google-adsense-account" content="ca-pub-8891008381559704">
+  <meta property="og:site_name" content="KitSpark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Case Converter — camelCase, snake_case, Title Case | KitSpark">
+  <meta property="og:description" content="Convert text between camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE, Title Case, Sentence case and more — instantly, in your browser.">
+  <meta property="og:url" content="https://limbyoungheung.github.io/kit-spark/tools/case-converter/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Case Converter — camelCase, snake_case, Title Case | KitSpark">
+  <meta name="twitter:description" content="Convert text between camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE, Title Case, Sentence case and more — instantly, in your browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Cpath d='M36 8 16 36h14l-2 20 20-28H34l2-20z' fill='%23fde68a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ks-theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Case Converter — camelCase, snake_case, Title Case & More", "url": "https://limbyoungheung.github.io/kit-spark/tools/case-converter/", "description": "Convert text between camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE, Title Case, Sentence case and more — instantly, in your browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (runs in a web browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BH Studio", "url": "https://limbyoungheung.github.io/kit-spark/"}, "featureList": ["Type or paste text into the box — one phrase per line.", "Every case style appears instantly in the grid below.", "Mix styles too: userProfileSettings, parse-HTML and hello_world are all split into words automatically.", "Press Copy on any card to grab that style."]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://limbyoungheung.github.io/kit-spark/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://limbyoungheung.github.io/kit-spark/#tools"}, {"@type": "ListItem", "position": 3, "name": "Case Converter", "item": "https://limbyoungheung.github.io/kit-spark/tools/case-converter/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which case styles are available?", "acceptedAnswer": {"@type": "Answer", "text": "camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE, dot.case, Title Case, Sentence case, lowercase, UPPERCASE, aLtErNaTiNg case and iNVERSE case."}}, {"@type": "Question", "name": "How does it split words that are already joined?", "acceptedAnswer": {"@type": "Answer", "text": "It detects boundaries before uppercase letters (userProfile → user, Profile), acronyms (parseHTML → parse, HTML) and separators like _ - . and spaces."}}, {"@type": "Question", "name": "Can I convert multiple lines at once?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each line is treated as a separate phrase and converted on its own, so the output keeps the same number of lines."}}, {"@type": "Question", "name": "Is my text uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. Conversion happens in your browser as you type."}}]}</script>
+</head>
+<body data-tool="case-converter">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../index.html" aria-label="KitSpark home"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../../index.html#tools" aria-current="page">Tools</a>
+      <a href="../../about/index.html">About</a>
+      <a href="../../privacy/index.html">Privacy</a>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch color theme">🌙</button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../../index.html">Home</a><span class="sep">/</span><a href="../../index.html#tools">Tools</a><span class="sep">/</span><span>Case Converter</span>
+  </nav>
+  <div class="tool-head">
+    <div class="title-row">
+      <span class="tool-icon" aria-hidden="true">🔤</span>
+      <h1>Case Converter — camelCase, snake_case, Title Case &amp; More</h1>
+    </div>
+    <p class="lead">Paste any text and get twelve case styles side by side — camelCase, snake_case, kebab-case, CONSTANT_CASE, Title Case, Sentence case and more — with one-click copy for each.</p>
+    <span class="privacy-pill">🔒 100% private — runs locally in your browser</span>
+  </div>
+
+  <section class="tool-app" aria-label="Case Converter tool">
+<div class="panel">
+  <div class="field">
+    <label for="ccInput">Text to convert (one phrase per line)</label>
+    <textarea id="ccInput" class="mono" rows="4" spellcheck="false" placeholder="hello world example&#10;userProfileSettings"></textarea>
+  </div>
+  <div class="toolbar">
+    <button type="button" id="ccSample" class="btn ghost">Load sample</button>
+    <button type="button" id="ccClear" class="btn ghost">Clear</button>
+    <span class="hint">Each line is converted separately and updates as you type.</span>
+  </div>
+</div>
+
+<div class="case-grid">
+  <div class="case-card">
+    <div class="case-head"><span class="case-name">camelCase</span><button type="button" class="btn small ghost" data-copy="#case-camel">Copy</button></div>
+    <textarea id="case-camel" class="mono" aria-label="camelCase result" readonly rows="2" spellcheck="false"></textarea>
+  </div>
+  <div class="case-card">
+    <div class="case-head"><span class="case-name">PascalCase</span><button type="button" class="btn small ghost" data-copy="#case-pascal">Copy</button></div>
+    <textarea id="case-pascal" class="mono" aria-label="PascalCase result" readonly rows="2" spellcheck="false"></textarea>
+  </div>
+  <div class="case-card">
+    <div class="case-head"><span class="case-name">snake_case</span><button type="button" class="btn small ghost" data-copy="#case-snake">Copy</button></div>
+    <textarea id="case-snake" class="mono" aria-label="snake_case result" readonly rows="2" spellcheck="false"></textarea>
+  </div>
+  <div class="case-card">
+    <div class="case-head"><span class="case-name">kebab-case</span><button type="button" class="btn small ghost" data-copy="#case-kebab">Copy</button></div>
+    <textarea id="case-kebab" class="mono" aria-label="kebab-case result" readonly rows="2" spellcheck="false"></textarea>
+  </div>
+  <div class="case-card">
+    <div class="case-head"><span class="case-name">CONSTANT_CASE</span><button type="button" class="btn small ghost" data-copy="#case-constant">Copy</button></div>
+    <textarea id="case-constant" class="mono" aria-label="CONSTANT_CASE result" readonly rows="2" spellcheck="false"></textarea>
+  </div>
+  <div class="case-card">
+    <div class="case-head"><span class="case-name">dot.case</span><button type="button" class="btn small ghost" data-copy="#case-dot">Copy</button></div>
+    <textarea id="case-dot" class="mono" aria-label="dot.case result" readonly rows="2" spellcheck="false"></textarea>
+  </div>
+  <div class="case-card">
+    <div class="case-head"><span class="case-name">Title Case</span><button type="button" class="btn small ghost" data-copy="#case-title">Copy</button></div>
+    <textarea id="case-title" class="mono" aria-label="Title Case result" readonly rows="2" spellcheck="false"></textarea>
+  </div>
+  <div class="case-card">
+    <div class="case-head"><span class="case-name">Sentence case</span><button type="button" class="btn small ghost" data-copy="#case-sentence">Copy</button></div>
+    <textarea id="case-sentence" class="mono" aria-label="Sentence case result" readonly rows="2" spellcheck="false"></textarea>
+  </div>
+  <div class="case-card">
+    <div class="case-head"><span class="case-name">lowercase</span><button type="button" class="btn small ghost" data-copy="#case-lower">Copy</button></div>
+    <textarea id="case-lower" class="mono" aria-label="lowercase result" readonly rows="2" spellcheck="false"></textarea>
+  </div>
+  <div class="case-card">
+    <div class="case-head"><span class="case-name">UPPERCASE</span><button type="button" class="btn small ghost" data-copy="#case-upper">Copy</button></div>
+    <textarea id="case-upper" class="mono" aria-label="UPPERCASE result" readonly rows="2" spellcheck="false"></textarea>
+  </div>
+  <div class="case-card">
+    <div class="case-head"><span class="case-name">aLtErNaTiNg cAsE</span><button type="button" class="btn small ghost" data-copy="#case-alternating">Copy</button></div>
+    <textarea id="case-alternating" class="mono" aria-label="aLtErNaTiNg cAsE result" readonly rows="2" spellcheck="false"></textarea>
+  </div>
+  <div class="case-card">
+    <div class="case-head"><span class="case-name">iNVERSE cASE</span><button type="button" class="btn small ghost" data-copy="#case-inverse">Copy</button></div>
+    <textarea id="case-inverse" class="mono" aria-label="iNVERSE cASE result" readonly rows="2" spellcheck="false"></textarea>
+  </div>
+</div>
+  </section>
+
+  <section class="section">
+    <div class="two-col">
+      <div>
+        <h2>How to use Case Converter</h2>
+        <ol class="steps">
+          <li><span>Type or paste text into the box — one phrase per line.</span></li>
+          <li><span>Every case style appears instantly in the grid below.</span></li>
+          <li><span>Mix styles too: <em>userProfileSettings</em>, <em>parse-HTML</em> and <em>hello_world</em> are all split into words automatically.</span></li>
+          <li><span>Press <strong>Copy</strong> on any card to grab that style.</span></li>
+        </ol>
+      </div>
+      <div>
+        <h2>FAQ</h2>
+        <div class="faq">
+          <details open><summary>Which case styles are available?</summary><p>camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE, dot.case, Title Case, Sentence case, lowercase, UPPERCASE, aLtErNaTiNg case and iNVERSE case.</p></details>
+          <details><summary>How does it split words that are already joined?</summary><p>It detects boundaries before uppercase letters (userProfile → user, Profile), acronyms (parseHTML → parse, HTML) and separators like _ - . and spaces.</p></details>
+          <details><summary>Can I convert multiple lines at once?</summary><p>Yes. Each line is treated as a separate phrase and converted on its own, so the output keeps the same number of lines.</p></details>
+          <details><summary>Is my text uploaded?</summary><p>No. Conversion happens in your browser as you type.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Related free tools</h2>
+    <div class="related">
+        <a href="../word-counter/index.html"><span aria-hidden="true">✍️</span>Word Counter</a>
+        <a href="../regex-tester/index.html"><span aria-hidden="true">🧪</span>Regex Tester</a>
+        <a href="../markdown-to-html/index.html"><span aria-hidden="true">📝</span>Markdown to HTML</a>
+    </div>
+  </section>
+
+<!-- AdSense slot placeholder (activate only after approval): <ins class="adsbygoogle" data-ad-client="ca-pub-8891008381559704" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins> — the AdSense script is intentionally not loaded in this static build. -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../../index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+        <p>Free, fast, privacy-first browser tools for developers, writers, designers and everyday work. Nothing you type leaves your device.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="../../tools/json-formatter/index.html">JSON Formatter</a></li>
+          <li><a href="../../tools/word-counter/index.html">Word Counter</a></li>
+          <li><a href="../../tools/password-generator/index.html">Password Generator</a></li>
+          <li><a href="../../tools/url-base64-encoder/index.html">URL &amp; Base64 Encoder</a></li>
+          <li><a href="../../tools/regex-tester/index.html">Regex Tester</a></li>
+          <li><a href="../../tools/resume-ats-matcher/index.html">ATS Resume Matcher</a></li>
+          <li><a href="../../tools/timestamp-converter/index.html">Timestamp Converter</a></li>
+          <li><a href="../../tools/case-converter/index.html">Case Converter</a></li>
+          <li><a href="../../tools/color-contrast-checker/index.html">Contrast Checker</a></li>
+          <li><a href="../../tools/markdown-to-html/index.html">Markdown to HTML</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../../about/index.html">About</a></li>
+          <li><a href="../../privacy/index.html">Privacy Policy</a></li>
+          <li><a href="../../terms/index.html">Terms of Use</a></li>
+          <li><a href="../../index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 BH Studio · KitSpark. All tools are free to use, as-is.</span>
+      <span class="badge private"><span class="dot"></span>100% private — runs locally in your browser</span>
+    </div>
+  </div>
+</footer>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>

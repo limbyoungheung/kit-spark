@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>URL &amp; Base64 Encoder / Decoder — Free Online Tool | KitSpark</title>
+  <meta name="description" content="Encode and decode URLs (percent-encoding) and Base64 with full UTF-8 support, including URL-safe Base64. Fast, private and entirely in your browser.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://limbyoungheung.github.io/kit-spark/tools/url-base64-encoder/">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="google-adsense-account" content="ca-pub-8891008381559704">
+  <meta property="og:site_name" content="KitSpark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="URL &amp; Base64 Encoder / Decoder — Free Online Tool | KitSpark">
+  <meta property="og:description" content="Encode and decode URLs (percent-encoding) and Base64 with full UTF-8 support, including URL-safe Base64. Fast, private and entirely in your browser.">
+  <meta property="og:url" content="https://limbyoungheung.github.io/kit-spark/tools/url-base64-encoder/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="URL &amp; Base64 Encoder / Decoder — Free Online Tool | KitSpark">
+  <meta name="twitter:description" content="Encode and decode URLs (percent-encoding) and Base64 with full UTF-8 support, including URL-safe Base64. Fast, private and entirely in your browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Cpath d='M36 8 16 36h14l-2 20 20-28H34l2-20z' fill='%23fde68a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ks-theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "URL & Base64 Encoder / Decoder", "url": "https://limbyoungheung.github.io/kit-spark/tools/url-base64-encoder/", "description": "Encode and decode URLs (percent-encoding) and Base64 with full UTF-8 support, including URL-safe Base64. Fast, private and entirely in your browser.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any (runs in a web browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BH Studio", "url": "https://limbyoungheung.github.io/kit-spark/"}, "featureList": ["For URLs: paste a link or text and click Encode or Decode.", "For Base64: paste text or Base64 into the right-hand box and choose Encode or Decode.", "Tick URL-safe Base64 if the value is going into a URL or filename.", "Use ⇅ Use result as input to reverse a conversion in one click, or Copy to grab the output."]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://limbyoungheung.github.io/kit-spark/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://limbyoungheung.github.io/kit-spark/#tools"}, {"@type": "ListItem", "position": 3, "name": "URL & Base64 Encoder", "item": "https://limbyoungheung.github.io/kit-spark/tools/url-base64-encoder/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which characters does URL encoding change?", "acceptedAnswer": {"@type": "Answer", "text": "Percent-encoding replaces characters that are unsafe in a URL (spaces, &, ?, #, non-ASCII text and more) with a % followed by two hexadecimal digits. Letters, digits and - _ . ! ~ * ' ( ) stay as they are, matching JavaScript's encodeURIComponent()."}}, {"@type": "Question", "name": "Does Base64 support emoji and Korean text?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Input is converted to UTF-8 bytes before encoding, so emoji, Korean, Japanese and other scripts round-trip perfectly."}}, {"@type": "Question", "name": "What is URL-safe Base64?", "acceptedAnswer": {"@type": "Answer", "text": "It replaces + with - and / with _, and removes padding, so the value can be used inside URLs, cookies and filenames. The decoder accepts both standard and URL-safe input."}}, {"@type": "Question", "name": "Why does decoding show an error?", "acceptedAnswer": {"@type": "Answer", "text": "The input probably contains characters outside the Base64 alphabet, or the padding is wrong. Check for line breaks or missing characters and try again."}}]}</script>
+</head>
+<body data-tool="url-base64-encoder">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../index.html" aria-label="KitSpark home"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../../index.html#tools" aria-current="page">Tools</a>
+      <a href="../../about/index.html">About</a>
+      <a href="../../privacy/index.html">Privacy</a>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch color theme">🌙</button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../../index.html">Home</a><span class="sep">/</span><a href="../../index.html#tools">Tools</a><span class="sep">/</span><span>URL &amp; Base64 Encoder</span>
+  </nav>
+  <div class="tool-head">
+    <div class="title-row">
+      <span class="tool-icon" aria-hidden="true">🔗</span>
+      <h1>URL &amp; Base64 Encoder / Decoder</h1>
+    </div>
+    <p class="lead">Encode or decode URLs with percent-encoding and convert text to and from Base64 — with full UTF-8 support for emoji and non-Latin scripts. Both directions run instantly in your browser.</p>
+    <span class="privacy-pill">🔒 100% private — runs locally in your browser</span>
+  </div>
+
+  <section class="tool-app" aria-label="URL &amp; Base64 Encoder tool">
+<div class="grid2">
+  <div class="panel">
+    <h2>URL encoder / decoder</h2>
+    <div class="field">
+      <label for="ueUrlInput">Text or URL</label>
+      <textarea id="ueUrlInput" class="mono" rows="5" spellcheck="false" placeholder="https://example.com/search?q=hello world"></textarea>
+    </div>
+    <div class="toolbar" id="ueUrlButtons">
+      <button type="button" class="btn primary" data-mode="encode">Encode</button>
+      <button type="button" class="btn" data-mode="decode">Decode</button>
+      <button type="button" class="btn ghost" id="ueUrlSwap">⇅ Use result as input</button>
+    </div>
+    <div id="ueUrlStatus" class="status" role="status" aria-live="polite"></div>
+    <div class="field">
+      <label for="ueUrlOutput">Result</label>
+      <textarea id="ueUrlOutput" class="mono" rows="5" readonly spellcheck="false" placeholder="Result appears here…"></textarea>
+    </div>
+    <div class="toolbar">
+      <button type="button" class="btn small" data-copy="#ueUrlOutput">Copy</button>
+      <button type="button" class="btn ghost small" id="ueSample">Load sample</button>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>Base64 encoder / decoder</h2>
+    <div class="field">
+      <label for="b64Input">Text or Base64</label>
+      <textarea id="b64Input" class="mono" rows="5" spellcheck="false" placeholder="Hello, world! 🚀"></textarea>
+    </div>
+    <div class="toolbar" id="b64Buttons">
+      <button type="button" class="btn primary" data-mode="encode">Encode</button>
+      <button type="button" class="btn" data-mode="decode">Decode</button>
+      <button type="button" class="btn ghost" id="b64Swap">⇅ Use result as input</button>
+    </div>
+    <label class="check"><input type="checkbox" id="b64UrlSafe"> URL-safe Base64 (− and _, no padding)</label>
+    <div id="b64Status" class="status" role="status" aria-live="polite"></div>
+    <div class="field">
+      <label for="b64Output">Result</label>
+      <textarea id="b64Output" class="mono" rows="5" readonly spellcheck="false" placeholder="Result appears here…"></textarea>
+    </div>
+    <div class="toolbar">
+      <button type="button" class="btn small" data-copy="#b64Output">Copy</button>
+      <button type="button" class="btn ghost small" id="b64Sample">Load sample</button>
+    </div>
+  </div>
+</div>
+  </section>
+
+  <section class="section">
+    <div class="two-col">
+      <div>
+        <h2>How to use URL &amp; Base64 Encoder</h2>
+        <ol class="steps">
+          <li><span>For URLs: paste a link or text and click <strong>Encode</strong> or <strong>Decode</strong>.</span></li>
+          <li><span>For Base64: paste text or Base64 into the right-hand box and choose <strong>Encode</strong> or <strong>Decode</strong>.</span></li>
+          <li><span>Tick <strong>URL-safe Base64</strong> if the value is going into a URL or filename.</span></li>
+          <li><span>Use <strong>⇅ Use result as input</strong> to reverse a conversion in one click, or <strong>Copy</strong> to grab the output.</span></li>
+        </ol>
+      </div>
+      <div>
+        <h2>FAQ</h2>
+        <div class="faq">
+          <details open><summary>Which characters does URL encoding change?</summary><p>Percent-encoding replaces characters that are unsafe in a URL (spaces, &amp;, ?, #, non-ASCII text and more) with a % followed by two hexadecimal digits. Letters, digits and - _ . ! ~ * ' ( ) stay as they are, matching JavaScript's encodeURIComponent().</p></details>
+          <details><summary>Does Base64 support emoji and Korean text?</summary><p>Yes. Input is converted to UTF-8 bytes before encoding, so emoji, Korean, Japanese and other scripts round-trip perfectly.</p></details>
+          <details><summary>What is URL-safe Base64?</summary><p>It replaces + with - and / with _, and removes padding, so the value can be used inside URLs, cookies and filenames. The decoder accepts both standard and URL-safe input.</p></details>
+          <details><summary>Why does decoding show an error?</summary><p>The input probably contains characters outside the Base64 alphabet, or the padding is wrong. Check for line breaks or missing characters and try again.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Related free tools</h2>
+    <div class="related">
+        <a href="../json-formatter/index.html"><span aria-hidden="true">🧩</span>JSON Formatter</a>
+        <a href="../regex-tester/index.html"><span aria-hidden="true">🧪</span>Regex Tester</a>
+        <a href="../markdown-to-html/index.html"><span aria-hidden="true">📝</span>Markdown to HTML</a>
+    </div>
+  </section>
+
+<!-- AdSense slot placeholder (activate only after approval): <ins class="adsbygoogle" data-ad-client="ca-pub-8891008381559704" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins> — the AdSense script is intentionally not loaded in this static build. -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../../index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+        <p>Free, fast, privacy-first browser tools for developers, writers, designers and everyday work. Nothing you type leaves your device.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="../../tools/json-formatter/index.html">JSON Formatter</a></li>
+          <li><a href="../../tools/word-counter/index.html">Word Counter</a></li>
+          <li><a href="../../tools/password-generator/index.html">Password Generator</a></li>
+          <li><a href="../../tools/url-base64-encoder/index.html">URL &amp; Base64 Encoder</a></li>
+          <li><a href="../../tools/regex-tester/index.html">Regex Tester</a></li>
+          <li><a href="../../tools/resume-ats-matcher/index.html">ATS Resume Matcher</a></li>
+          <li><a href="../../tools/timestamp-converter/index.html">Timestamp Converter</a></li>
+          <li><a href="../../tools/case-converter/index.html">Case Converter</a></li>
+          <li><a href="../../tools/color-contrast-checker/index.html">Contrast Checker</a></li>
+          <li><a href="../../tools/markdown-to-html/index.html">Markdown to HTML</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../../about/index.html">About</a></li>
+          <li><a href="../../privacy/index.html">Privacy Policy</a></li>
+          <li><a href="../../terms/index.html">Terms of Use</a></li>
+          <li><a href="../../index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 BH Studio · KitSpark. All tools are free to use, as-is.</span>
+      <span class="badge private"><span class="dot"></span>100% private — runs locally in your browser</span>
+    </div>
+  </div>
+</footer>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regex Tester with Live Highlight — Free &amp; Private | KitSpark</title>
+  <meta name="description" content="Test JavaScript regular expressions as you type with live match highlighting, flags, capture groups and a replace preview. Runs locally in your browser.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://limbyoungheung.github.io/kit-spark/tools/regex-tester/">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="google-adsense-account" content="ca-pub-8891008381559704">
+  <meta property="og:site_name" content="KitSpark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Regex Tester with Live Highlight — Free &amp; Private | KitSpark">
+  <meta property="og:description" content="Test JavaScript regular expressions as you type with live match highlighting, flags, capture groups and a replace preview. Runs locally in your browser.">
+  <meta property="og:url" content="https://limbyoungheung.github.io/kit-spark/tools/regex-tester/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Regex Tester with Live Highlight — Free &amp; Private | KitSpark">
+  <meta name="twitter:description" content="Test JavaScript regular expressions as you type with live match highlighting, flags, capture groups and a replace preview. Runs locally in your browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Cpath d='M36 8 16 36h14l-2 20 20-28H34l2-20z' fill='%23fde68a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ks-theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Regex Tester with Live Highlight", "url": "https://limbyoungheung.github.io/kit-spark/tools/regex-tester/", "description": "Test JavaScript regular expressions as you type with live match highlighting, flags, capture groups and a replace preview. Runs locally in your browser.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any (runs in a web browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BH Studio", "url": "https://limbyoungheung.github.io/kit-spark/"}, "featureList": ["Type your pattern in the regular expression box (without surrounding slashes).", "Toggle the g, i, m, s and u flags you need.", "Paste sample text into the test box and watch matches highlight live.", "Check the match table for positions and capture groups, then try a replacement in the last panel."]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://limbyoungheung.github.io/kit-spark/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://limbyoungheung.github.io/kit-spark/#tools"}, {"@type": "ListItem", "position": 3, "name": "Regex Tester", "item": "https://limbyoungheung.github.io/kit-spark/tools/regex-tester/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which regex flavour does it use?", "acceptedAnswer": {"@type": "Answer", "text": "JavaScript (ECMAScript) regular expressions, exactly as your browser's RegExp engine interprets them — the same syntax you use in web code."}}, {"@type": "Question", "name": "Why do I only see the first match?", "acceptedAnswer": {"@type": "Answer", "text": "The g (global) flag controls whether all matches are returned. Tick g to highlight and list every match; without it only the first match counts."}}, {"@type": "Question", "name": "What is a zero-length match?", "acceptedAnswer": {"@type": "Answer", "text": "A pattern such as ^ or \\b can match without consuming characters. Those are shown as a thin marker in the highlight view."}}, {"@type": "Question", "name": "Is my text sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Matching runs inside your browser's JavaScript engine; nothing is uploaded."}}]}</script>
+</head>
+<body data-tool="regex-tester">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../index.html" aria-label="KitSpark home"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../../index.html#tools" aria-current="page">Tools</a>
+      <a href="../../about/index.html">About</a>
+      <a href="../../privacy/index.html">Privacy</a>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch color theme">🌙</button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../../index.html">Home</a><span class="sep">/</span><a href="../../index.html#tools">Tools</a><span class="sep">/</span><span>Regex Tester</span>
+  </nav>
+  <div class="tool-head">
+    <div class="title-row">
+      <span class="tool-icon" aria-hidden="true">🧪</span>
+      <h1>Regex Tester with Live Highlight</h1>
+    </div>
+    <p class="lead">Write a JavaScript regular expression and watch matches light up inside your test text. Inspect capture groups, toggle flags and preview replacements instantly.</p>
+    <span class="privacy-pill">🔒 100% private — runs locally in your browser</span>
+  </div>
+
+  <section class="tool-app" aria-label="Regex Tester tool">
+<div class="panel">
+  <div class="field">
+    <label for="rgPattern">Regular expression pattern (no surrounding slashes)</label>
+    <input type="text" id="rgPattern" class="mono" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="e.g. \b[\w.+-]+@[\w-]+\.[\w.-]+\b">
+  </div>
+  <div class="toolbar">
+    <span class="label">Flags</span>
+    <label class="check"><input type="checkbox" id="rgG" checked> g <span class="hint">global</span></label>
+    <label class="check"><input type="checkbox" id="rgI"> i <span class="hint">ignore case</span></label>
+    <label class="check"><input type="checkbox" id="rgM"> m <span class="hint">multiline</span></label>
+    <label class="check"><input type="checkbox" id="rgS"> s <span class="hint">dotAll</span></label>
+    <label class="check"><input type="checkbox" id="rgU"> u <span class="hint">unicode</span></label>
+    <span class="spacer"></span>
+    <button type="button" class="btn ghost small" id="rgSample">Load example</button>
+    <button type="button" class="btn ghost small" id="rgClear">Clear</button>
+  </div>
+  <div class="field">
+    <label for="rgText">Test string</label>
+    <textarea id="rgText" class="mono" rows="6" spellcheck="false" placeholder="Paste the text you want to test…"></textarea>
+  </div>
+  <div id="rgStatus" class="status" role="status" aria-live="polite"></div>
+</div>
+
+<div class="panel">
+  <h2>Live highlight <span class="hint" id="rgCount">0 matches</span></h2>
+  <div class="rg-preview" id="rgPreview" aria-live="polite">Matches will be highlighted here as you type.</div>
+  <div class="kw-section">
+    <h3>Matches</h3>
+    <div class="table-wrap">
+      <table class="matches">
+        <thead><tr><th>#</th><th>Index</th><th>Match</th><th>Groups</th></tr></thead>
+        <tbody id="rgMatches"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="panel">
+  <h2>Replace preview</h2>
+  <div class="field">
+    <label for="rgReplace">Replacement (supports $1, $2, $&amp; …)</label>
+    <input type="text" id="rgReplace" class="mono" spellcheck="false" placeholder="e.g. [$&amp;]">
+  </div>
+  <div class="field">
+    <label for="rgReplaceOut">Text after replacement</label>
+    <textarea id="rgReplaceOut" class="mono" rows="4" readonly spellcheck="false"></textarea>
+  </div>
+</div>
+  </section>
+
+  <section class="section">
+    <div class="two-col">
+      <div>
+        <h2>How to use Regex Tester</h2>
+        <ol class="steps">
+          <li><span>Type your pattern in the regular expression box (without surrounding slashes).</span></li>
+          <li><span>Toggle the <strong>g</strong>, <strong>i</strong>, <strong>m</strong>, <strong>s</strong> and <strong>u</strong> flags you need.</span></li>
+          <li><span>Paste sample text into the test box and watch matches highlight live.</span></li>
+          <li><span>Check the match table for positions and capture groups, then try a replacement in the last panel.</span></li>
+        </ol>
+      </div>
+      <div>
+        <h2>FAQ</h2>
+        <div class="faq">
+          <details open><summary>Which regex flavour does it use?</summary><p>JavaScript (ECMAScript) regular expressions, exactly as your browser's RegExp engine interprets them — the same syntax you use in web code.</p></details>
+          <details><summary>Why do I only see the first match?</summary><p>The g (global) flag controls whether all matches are returned. Tick g to highlight and list every match; without it only the first match counts.</p></details>
+          <details><summary>What is a zero-length match?</summary><p>A pattern such as ^ or \b can match without consuming characters. Those are shown as a thin marker in the highlight view.</p></details>
+          <details><summary>Is my text sent anywhere?</summary><p>No. Matching runs inside your browser's JavaScript engine; nothing is uploaded.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Related free tools</h2>
+    <div class="related">
+        <a href="../json-formatter/index.html"><span aria-hidden="true">🧩</span>JSON Formatter</a>
+        <a href="../url-base64-encoder/index.html"><span aria-hidden="true">🔗</span>URL &amp; Base64 Encoder</a>
+        <a href="../case-converter/index.html"><span aria-hidden="true">🔤</span>Case Converter</a>
+    </div>
+  </section>
+
+<!-- AdSense slot placeholder (activate only after approval): <ins class="adsbygoogle" data-ad-client="ca-pub-8891008381559704" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins> — the AdSense script is intentionally not loaded in this static build. -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../../index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+        <p>Free, fast, privacy-first browser tools for developers, writers, designers and everyday work. Nothing you type leaves your device.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="../../tools/json-formatter/index.html">JSON Formatter</a></li>
+          <li><a href="../../tools/word-counter/index.html">Word Counter</a></li>
+          <li><a href="../../tools/password-generator/index.html">Password Generator</a></li>
+          <li><a href="../../tools/url-base64-encoder/index.html">URL &amp; Base64 Encoder</a></li>
+          <li><a href="../../tools/regex-tester/index.html">Regex Tester</a></li>
+          <li><a href="../../tools/resume-ats-matcher/index.html">ATS Resume Matcher</a></li>
+          <li><a href="../../tools/timestamp-converter/index.html">Timestamp Converter</a></li>
+          <li><a href="../../tools/case-converter/index.html">Case Converter</a></li>
+          <li><a href="../../tools/color-contrast-checker/index.html">Contrast Checker</a></li>
+          <li><a href="../../tools/markdown-to-html/index.html">Markdown to HTML</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../../about/index.html">About</a></li>
+          <li><a href="../../privacy/index.html">Privacy Policy</a></li>
+          <li><a href="../../terms/index.html">Terms of Use</a></li>
+          <li><a href="../../index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 BH Studio · KitSpark. All tools are free to use, as-is.</span>
+      <span class="badge private"><span class="dot"></span>100% private — runs locally in your browser</span>
+    </div>
+  </div>
+</footer>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume ATS Keyword Matcher — Free Keyword Scanner | KitSpark</title>
+  <meta name="description" content="Paste your resume and a job description to see your keyword match score, matched skills and the missing keywords to add — instantly, with no uploads.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://limbyoungheung.github.io/kit-spark/tools/resume-ats-matcher/">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="google-adsense-account" content="ca-pub-8891008381559704">
+  <meta property="og:site_name" content="KitSpark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Resume ATS Keyword Matcher — Free Keyword Scanner | KitSpark">
+  <meta property="og:description" content="Paste your resume and a job description to see your keyword match score, matched skills and the missing keywords to add — instantly, with no uploads.">
+  <meta property="og:url" content="https://limbyoungheung.github.io/kit-spark/tools/resume-ats-matcher/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Resume ATS Keyword Matcher — Free Keyword Scanner | KitSpark">
+  <meta name="twitter:description" content="Paste your resume and a job description to see your keyword match score, matched skills and the missing keywords to add — instantly, with no uploads.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Cpath d='M36 8 16 36h14l-2 20 20-28H34l2-20z' fill='%23fde68a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ks-theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Resume ATS Keyword Matcher", "url": "https://limbyoungheung.github.io/kit-spark/tools/resume-ats-matcher/", "description": "Paste your resume and a job description to see your keyword match score, matched skills and the missing keywords to add — instantly, with no uploads.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (runs in a web browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BH Studio", "url": "https://limbyoungheung.github.io/kit-spark/"}, "featureList": ["Paste your resume text into the left box.", "Paste the job description into the right box.", "Click Analyze match — or just wait, it updates as you type.", "Work the missing keywords you genuinely have into your resume, then analyze again."]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://limbyoungheung.github.io/kit-spark/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://limbyoungheung.github.io/kit-spark/#tools"}, {"@type": "ListItem", "position": 3, "name": "ATS Resume Matcher", "item": "https://limbyoungheung.github.io/kit-spark/tools/resume-ats-matcher/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my resume uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The comparison runs entirely in your browser; your resume and the job description never leave your device."}}, {"@type": "Question", "name": "How is the match score calculated?", "acceptedAnswer": {"@type": "Answer", "text": "We extract the most important single words and two-word phrases from the job description (excluding common filler words), then weight them by how often they appear. Your score is the share of that weight your resume covers."}}, {"@type": "Question", "name": "Which keywords are most important?", "acceptedAnswer": {"@type": "Answer", "text": "Those listed first under Missing keywords carry the highest weight — they appear most often in the job description or as repeated two-word phrases."}}, {"@type": "Question", "name": "Will this guarantee I pass an ATS?", "acceptedAnswer": {"@type": "Answer", "text": "No tool can guarantee that. ATS platforms differ widely; the best strategy is honest, relevant wording that mirrors the job description's real requirements."}}, {"@type": "Question", "name": "Does it check formatting or design?", "acceptedAnswer": {"@type": "Answer", "text": "No — it compares text only. Keep your resume simple, single-column and free of tables or images for the best ATS compatibility."}}]}</script>
+</head>
+<body data-tool="resume-ats-matcher">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../index.html" aria-label="KitSpark home"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../../index.html#tools" aria-current="page">Tools</a>
+      <a href="../../about/index.html">About</a>
+      <a href="../../privacy/index.html">Privacy</a>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch color theme">🌙</button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../../index.html">Home</a><span class="sep">/</span><a href="../../index.html#tools">Tools</a><span class="sep">/</span><span>ATS Resume Matcher</span>
+  </nav>
+  <div class="tool-head">
+    <div class="title-row">
+      <span class="tool-icon" aria-hidden="true">📄</span>
+      <h1>Resume ATS Keyword Matcher</h1>
+    </div>
+    <p class="lead">Paste your resume and a job description to see how well they line up: an instant match score, the keywords you already cover and the ones still missing — so your application gets past applicant tracking systems (ATS).</p>
+    <span class="privacy-pill">🔒 100% private — runs locally in your browser</span>
+  </div>
+
+  <section class="tool-app" aria-label="ATS Resume Matcher tool">
+<div class="panel">
+  <div class="grid2">
+    <div class="field">
+      <label for="atsResume">1 · Your resume or CV text</label>
+      <textarea id="atsResume" rows="11" placeholder="Paste your resume text here…"></textarea>
+    </div>
+    <div class="field">
+      <label for="atsJd">2 · Job description</label>
+      <textarea id="atsJd" rows="11" placeholder="Paste the job posting here…"></textarea>
+    </div>
+  </div>
+  <div class="toolbar">
+    <button type="button" id="atsAnalyze" class="btn primary">Analyze match</button>
+    <button type="button" id="atsSample" class="btn ghost">Load sample</button>
+    <button type="button" id="atsClear" class="btn ghost">Clear</button>
+    <span class="hint">Runs in your browser — your resume never leaves this device.</span>
+  </div>
+  <div id="atsStatus" class="status" role="status" aria-live="polite"></div>
+</div>
+
+<div class="panel" id="atsResults" hidden>
+  <div class="score-wrap">
+    <div class="score-ring" id="atsRing" role="img" aria-label="Keyword match score">
+      <div class="inner"><span class="pct" id="atsScore">0%</span><span class="cap">Match</span></div>
+    </div>
+    <div class="col">
+      <h2 class="result-lead">ATS keyword match</h2>
+      <p class="result-verdict" id="atsVerdict"></p>
+      <p class="hint" id="atsStats"></p>
+    </div>
+  </div>
+  <div class="kw-section">
+    <h3>Matched keywords</h3>
+    <div class="chips" id="atsMatched"></div>
+  </div>
+  <div class="kw-section">
+    <h3>Missing keywords — consider adding these</h3>
+    <div class="chips" id="atsMissing"></div>
+  </div>
+</div>
+  </section>
+
+  <section class="section">
+    <div class="two-col">
+      <div>
+        <h2>How to use ATS Resume Matcher</h2>
+        <ol class="steps">
+          <li><span>Paste your resume text into the left box.</span></li>
+          <li><span>Paste the job description into the right box.</span></li>
+          <li><span>Click <strong>Analyze match</strong> — or just wait, it updates as you type.</span></li>
+          <li><span>Work the missing keywords you genuinely have into your resume, then analyze again.</span></li>
+        </ol>
+      </div>
+      <div>
+        <h2>FAQ</h2>
+        <div class="faq">
+          <details open><summary>Is my resume uploaded anywhere?</summary><p>No. The comparison runs entirely in your browser; your resume and the job description never leave your device.</p></details>
+          <details><summary>How is the match score calculated?</summary><p>We extract the most important single words and two-word phrases from the job description (excluding common filler words), then weight them by how often they appear. Your score is the share of that weight your resume covers.</p></details>
+          <details><summary>Which keywords are most important?</summary><p>Those listed first under Missing keywords carry the highest weight — they appear most often in the job description or as repeated two-word phrases.</p></details>
+          <details><summary>Will this guarantee I pass an ATS?</summary><p>No tool can guarantee that. ATS platforms differ widely; the best strategy is honest, relevant wording that mirrors the job description's real requirements.</p></details>
+          <details><summary>Does it check formatting or design?</summary><p>No — it compares text only. Keep your resume simple, single-column and free of tables or images for the best ATS compatibility.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Related free tools</h2>
+    <div class="related">
+        <a href="../word-counter/index.html"><span aria-hidden="true">✍️</span>Word Counter</a>
+        <a href="../case-converter/index.html"><span aria-hidden="true">🔤</span>Case Converter</a>
+        <a href="../markdown-to-html/index.html"><span aria-hidden="true">📝</span>Markdown to HTML</a>
+    </div>
+  </section>
+
+<!-- AdSense slot placeholder (activate only after approval): <ins class="adsbygoogle" data-ad-client="ca-pub-8891008381559704" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins> — the AdSense script is intentionally not loaded in this static build. -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../../index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+        <p>Free, fast, privacy-first browser tools for developers, writers, designers and everyday work. Nothing you type leaves your device.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="../../tools/json-formatter/index.html">JSON Formatter</a></li>
+          <li><a href="../../tools/word-counter/index.html">Word Counter</a></li>
+          <li><a href="../../tools/password-generator/index.html">Password Generator</a></li>
+          <li><a href="../../tools/url-base64-encoder/index.html">URL &amp; Base64 Encoder</a></li>
+          <li><a href="../../tools/regex-tester/index.html">Regex Tester</a></li>
+          <li><a href="../../tools/resume-ats-matcher/index.html">ATS Resume Matcher</a></li>
+          <li><a href="../../tools/timestamp-converter/index.html">Timestamp Converter</a></li>
+          <li><a href="../../tools/case-converter/index.html">Case Converter</a></li>
+          <li><a href="../../tools/color-contrast-checker/index.html">Contrast Checker</a></li>
+          <li><a href="../../tools/markdown-to-html/index.html">Markdown to HTML</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../../about/index.html">About</a></li>
+          <li><a href="../../privacy/index.html">Privacy Policy</a></li>
+          <li><a href="../../terms/index.html">Terms of Use</a></li>
+          <li><a href="../../index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 BH Studio · KitSpark. All tools are free to use, as-is.</span>
+      <span class="badge private"><span class="dot"></span>100% private — runs locally in your browser</span>
+    </div>
+  </div>
+</footer>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>

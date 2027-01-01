@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Markdown to HTML Converter with Live Preview — Free | KitSpark</title>
+  <meta name="description" content="Type Markdown and get clean, safe HTML with a live preview. Headings, lists, tables, code blocks and links — all converted locally in your browser.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://limbyoungheung.github.io/kit-spark/tools/markdown-to-html/">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="google-adsense-account" content="ca-pub-8891008381559704">
+  <meta property="og:site_name" content="KitSpark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Markdown to HTML Converter with Live Preview — Free | KitSpark">
+  <meta property="og:description" content="Type Markdown and get clean, safe HTML with a live preview. Headings, lists, tables, code blocks and links — all converted locally in your browser.">
+  <meta property="og:url" content="https://limbyoungheung.github.io/kit-spark/tools/markdown-to-html/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Markdown to HTML Converter with Live Preview — Free | KitSpark">
+  <meta name="twitter:description" content="Type Markdown and get clean, safe HTML with a live preview. Headings, lists, tables, code blocks and links — all converted locally in your browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Cpath d='M36 8 16 36h14l-2 20 20-28H34l2-20z' fill='%23fde68a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ks-theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Markdown to HTML Converter with Live Preview", "url": "https://limbyoungheung.github.io/kit-spark/tools/markdown-to-html/", "description": "Type Markdown and get clean, safe HTML with a live preview. Headings, lists, tables, code blocks and links — all converted locally in your browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (runs in a web browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BH Studio", "url": "https://limbyoungheung.github.io/kit-spark/"}, "featureList": ["Type or paste Markdown into the source box — or click Load sample.", "Switch between the Preview and HTML tabs to see the rendered result or the generated code.", "Press Copy HTML to copy the markup, or Download .html for a standalone page.", "Raw HTML in your Markdown is escaped and displayed as text — it never executes."]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://limbyoungheung.github.io/kit-spark/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://limbyoungheung.github.io/kit-spark/#tools"}, {"@type": "ListItem", "position": 3, "name": "Markdown to HTML", "item": "https://limbyoungheung.github.io/kit-spark/tools/markdown-to-html/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which Markdown features are supported?", "acceptedAnswer": {"@type": "Answer", "text": "Headings (# to ######), bold, italic, strikethrough, inline code, fenced code blocks, links, images, ordered and unordered lists (including task lists), blockquotes, tables, horizontal rules and paragraphs. Remote images are shown as a placeholder in the preview so nothing is fetched; the generated HTML keeps the full <img> tag."}}, {"@type": "Question", "name": "Is the generated HTML safe?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your input is HTML-escaped before parsing, so any raw HTML tags or script code you type appear as plain text instead of running. Links only allow http, https, mailto, anchor and relative URLs."}}, {"@type": "Question", "name": "Why is raw HTML escaped instead of rendered?", "acceptedAnswer": {"@type": "Answer", "text": "It prevents accidental markup breakage and cross-site scripting. If you write <b>like this</b>, you will see the literal tags in the output."}}, {"@type": "Question", "name": "Does the converter send my Markdown anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The conversion runs entirely in your browser."}}]}</script>
+</head>
+<body data-tool="markdown-to-html">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../index.html" aria-label="KitSpark home"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../../index.html#tools" aria-current="page">Tools</a>
+      <a href="../../about/index.html">About</a>
+      <a href="../../privacy/index.html">Privacy</a>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch color theme">🌙</button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../../index.html">Home</a><span class="sep">/</span><a href="../../index.html#tools">Tools</a><span class="sep">/</span><span>Markdown to HTML</span>
+  </nav>
+  <div class="tool-head">
+    <div class="title-row">
+      <span class="tool-icon" aria-hidden="true">📝</span>
+      <h1>Markdown to HTML Converter with Live Preview</h1>
+    </div>
+    <p class="lead">Write or paste Markdown and see a live preview beside clean, safe HTML you can copy or download. Headings, lists, tables, blockquotes, code blocks and links are all supported.</p>
+    <span class="privacy-pill">🔒 100% private — runs locally in your browser</span>
+  </div>
+
+  <section class="tool-app" aria-label="Markdown to HTML tool">
+<div class="panel">
+  <div class="field">
+    <label for="mdInput">Markdown source</label>
+    <textarea id="mdInput" class="mono" rows="12" spellcheck="false" placeholder="# Hello Markdown&#10;&#10;Type **bold**, *italic*, `code` and [links](https://example.com)."># KitSpark Markdown Demo
+
+Write **Markdown** on the left and get clean, *safe* HTML on the right.
+
+## Features
+
+- Live preview as you type
+- **Bold**, *italic*, ~~strikethrough~~ and `inline code`
+- [Safe links](https://example.com) open in a new tab
+
+1. Paste or type Markdown
+2. Copy the generated HTML
+3. Use it in your blog or email
+
+> Tip: raw HTML tags are escaped and shown as text, never executed.
+
+```js
+const greet = (name) => `Hello, ${name}!`;
+console.log(greet("KitSpark"));
+```
+
+| Feature | Free | Local |
+| --- | :---: | :---: |
+| Markdown preview | Yes | Yes |
+| Uploads | No | Never |
+
+---
+
+Happy writing!</textarea>
+  </div>
+  <div class="toolbar">
+    <button type="button" class="btn ghost" id="mdSample">Load sample</button>
+    <button type="button" class="btn ghost" id="mdClear">Clear</button>
+    <button type="button" class="btn" id="mdDownload">Download .html</button>
+    <span class="spacer"></span>
+    <div class="tabs" role="tablist" aria-label="Output view">
+      <button type="button" class="tab" data-tab="mdPreviewPanel" aria-selected="true" role="tab">Preview</button>
+      <button type="button" class="tab" data-tab="mdHtmlPanel" aria-selected="false" role="tab">HTML</button>
+    </div>
+  </div>
+  <div id="mdStatus" class="status" role="status" aria-live="polite"></div>
+</div>
+
+<div class="panel tab-panel" id="mdPreviewPanel">
+  <div id="mdPreview" class="md-preview"></div>
+</div>
+
+<div class="panel tab-panel" id="mdHtmlPanel" hidden>
+  <div class="toolbar">
+    <button type="button" class="btn small" data-copy="#mdOutput">Copy HTML</button>
+    <span class="hint">Clean HTML output — escaped, no inline scripts.</span>
+  </div>
+  <textarea id="mdOutput" class="mono" rows="14" aria-label="Generated HTML output" readonly spellcheck="false"></textarea>
+</div>
+  </section>
+
+  <section class="section">
+    <div class="two-col">
+      <div>
+        <h2>How to use Markdown to HTML</h2>
+        <ol class="steps">
+          <li><span>Type or paste Markdown into the source box — or click <strong>Load sample</strong>.</span></li>
+          <li><span>Switch between the <strong>Preview</strong> and <strong>HTML</strong> tabs to see the rendered result or the generated code.</span></li>
+          <li><span>Press <strong>Copy HTML</strong> to copy the markup, or <strong>Download .html</strong> for a standalone page.</span></li>
+          <li><span>Raw HTML in your Markdown is escaped and displayed as text — it never executes.</span></li>
+        </ol>
+      </div>
+      <div>
+        <h2>FAQ</h2>
+        <div class="faq">
+          <details open><summary>Which Markdown features are supported?</summary><p>Headings (# to ######), bold, italic, strikethrough, inline code, fenced code blocks, links, images, ordered and unordered lists (including task lists), blockquotes, tables, horizontal rules and paragraphs. Remote images are shown as a placeholder in the preview so nothing is fetched; the generated HTML keeps the full <code>&lt;img&gt;</code> tag.</p></details>
+          <details><summary>Is the generated HTML safe?</summary><p>Yes. Your input is HTML-escaped before parsing, so any raw HTML tags or script code you type appear as plain text instead of running. Links only allow http, https, mailto, anchor and relative URLs.</p></details>
+          <details><summary>Why is raw HTML escaped instead of rendered?</summary><p>It prevents accidental markup breakage and cross-site scripting. If you write &lt;b&gt;like this&lt;/b&gt;, you will see the literal tags in the output.</p></details>
+          <details><summary>Does the converter send my Markdown anywhere?</summary><p>No. The conversion runs entirely in your browser.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Related free tools</h2>
+    <div class="related">
+        <a href="../word-counter/index.html"><span aria-hidden="true">✍️</span>Word Counter</a>
+        <a href="../case-converter/index.html"><span aria-hidden="true">🔤</span>Case Converter</a>
+        <a href="../json-formatter/index.html"><span aria-hidden="true">🧩</span>JSON Formatter</a>
+    </div>
+  </section>
+
+<!-- AdSense slot placeholder (activate only after approval): <ins class="adsbygoogle" data-ad-client="ca-pub-8891008381559704" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins> — the AdSense script is intentionally not loaded in this static build. -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../../index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+        <p>Free, fast, privacy-first browser tools for developers, writers, designers and everyday work. Nothing you type leaves your device.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="../../tools/json-formatter/index.html">JSON Formatter</a></li>
+          <li><a href="../../tools/word-counter/index.html">Word Counter</a></li>
+          <li><a href="../../tools/password-generator/index.html">Password Generator</a></li>
+          <li><a href="../../tools/url-base64-encoder/index.html">URL &amp; Base64 Encoder</a></li>
+          <li><a href="../../tools/regex-tester/index.html">Regex Tester</a></li>
+          <li><a href="../../tools/resume-ats-matcher/index.html">ATS Resume Matcher</a></li>
+          <li><a href="../../tools/timestamp-converter/index.html">Timestamp Converter</a></li>
+          <li><a href="../../tools/case-converter/index.html">Case Converter</a></li>
+          <li><a href="../../tools/color-contrast-checker/index.html">Contrast Checker</a></li>
+          <li><a href="../../tools/markdown-to-html/index.html">Markdown to HTML</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../../about/index.html">About</a></li>
+          <li><a href="../../privacy/index.html">Privacy Policy</a></li>
+          <li><a href="../../terms/index.html">Terms of Use</a></li>
+          <li><a href="../../index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 BH Studio · KitSpark. All tools are free to use, as-is.</span>
+      <span class="badge private"><span class="dot"></span>100% private — runs locally in your browser</span>
+    </div>
+  </div>
+</footer>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>

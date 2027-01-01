@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Color Contrast Checker — WCAG AA &amp; AAA Test | KitSpark</title>
+  <meta name="description" content="Check the contrast ratio of any text and background colour against WCAG AA and AAA, with live preview and one-click auto-fix to pass. Free and private.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://limbyoungheung.github.io/kit-spark/tools/color-contrast-checker/">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="google-adsense-account" content="ca-pub-8891008381559704">
+  <meta property="og:site_name" content="KitSpark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Color Contrast Checker — WCAG AA &amp; AAA Test | KitSpark">
+  <meta property="og:description" content="Check the contrast ratio of any text and background colour against WCAG AA and AAA, with live preview and one-click auto-fix to pass. Free and private.">
+  <meta property="og:url" content="https://limbyoungheung.github.io/kit-spark/tools/color-contrast-checker/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Color Contrast Checker — WCAG AA &amp; AAA Test | KitSpark">
+  <meta name="twitter:description" content="Check the contrast ratio of any text and background colour against WCAG AA and AAA, with live preview and one-click auto-fix to pass. Free and private.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Cpath d='M36 8 16 36h14l-2 20 20-28H34l2-20z' fill='%23fde68a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ks-theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Color Contrast Checker (WCAG AA & AAA)", "url": "https://limbyoungheung.github.io/kit-spark/tools/color-contrast-checker/", "description": "Check the contrast ratio of any text and background colour against WCAG AA and AAA, with live preview and one-click auto-fix to pass. Free and private.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (runs in a web browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BH Studio", "url": "https://limbyoungheung.github.io/kit-spark/"}, "featureList": ["Pick or type a text colour and a background colour (hex values like #1f2937 or #fff).", "Read the contrast ratio and the four WCAG pass/fail results.", "Check the live preview to see how the pair actually looks.", "If it fails, click Auto-fix text to pass AA to nudge the text colour just enough to reach 4.5:1."]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://limbyoungheung.github.io/kit-spark/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://limbyoungheung.github.io/kit-spark/#tools"}, {"@type": "ListItem", "position": 3, "name": "Contrast Checker", "item": "https://limbyoungheung.github.io/kit-spark/tools/color-contrast-checker/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a contrast ratio?", "acceptedAnswer": {"@type": "Answer", "text": "It compares the relative luminance of the text colour and the background colour on a scale from 1:1 to 21:1. Black on white is 21:1, the highest possible."}}, {"@type": "Question", "name": "What do WCAG AA and AAA require?", "acceptedAnswer": {"@type": "Answer", "text": "WCAG AA needs 4.5:1 for normal text and 3:1 for large text (18pt or 14pt bold and above). AAA needs 7:1 for normal text and 4.5:1 for large text."}}, {"@type": "Question", "name": "Which algorithm is used?", "acceptedAnswer": {"@type": "Answer", "text": "The standard WCAG 2.x relative luminance formula with sRGB linearisation — the same calculation used by accessibility auditing tools."}}, {"@type": "Question", "name": "Does auto-fix change my background?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only adjusts the text colour, blending it toward black or white by the smallest amount that reaches 4.5:1 with your background."}}]}</script>
+</head>
+<body data-tool="color-contrast-checker">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../index.html" aria-label="KitSpark home"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../../index.html#tools" aria-current="page">Tools</a>
+      <a href="../../about/index.html">About</a>
+      <a href="../../privacy/index.html">Privacy</a>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch color theme">🌙</button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../../index.html">Home</a><span class="sep">/</span><a href="../../index.html#tools">Tools</a><span class="sep">/</span><span>Contrast Checker</span>
+  </nav>
+  <div class="tool-head">
+    <div class="title-row">
+      <span class="tool-icon" aria-hidden="true">🎨</span>
+      <h1>Color Contrast Checker (WCAG AA &amp; AAA)</h1>
+    </div>
+    <p class="lead">Enter a text colour and a background colour to get the exact WCAG contrast ratio, pass/fail results for AA and AAA at normal and large text sizes, and a live preview.</p>
+    <span class="privacy-pill">🔒 100% private — runs locally in your browser</span>
+  </div>
+
+  <section class="tool-app" aria-label="Contrast Checker tool">
+<div class="panel">
+  <div class="grid2">
+    <div class="field">
+      <label for="ccFg">Text color (hex)</label>
+      <div class="color-row">
+        <input type="color" id="ccFgPicker" value="#1f2937" aria-label="Pick text color">
+        <input type="text" id="ccFg" value="#1f2937" spellcheck="false" maxlength="7" autocomplete="off">
+      </div>
+    </div>
+    <div class="field">
+      <label for="ccBg">Background color (hex)</label>
+      <div class="color-row">
+        <input type="color" id="ccBgPicker" value="#ffffff" aria-label="Pick background color">
+        <input type="text" id="ccBg" value="#ffffff" spellcheck="false" maxlength="7" autocomplete="off">
+      </div>
+    </div>
+  </div>
+  <div class="toolbar">
+    <button type="button" class="btn" id="ccSwap">⇅ Swap colors</button>
+    <button type="button" class="btn" id="ccFix">Auto-fix text to pass AA</button>
+    <button type="button" class="btn ghost" id="ccSample">Load sample</button>
+  </div>
+  <div id="ccStatus" class="status" role="status" aria-live="polite"></div>
+</div>
+
+<div class="panel">
+  <h2>Contrast ratio</h2>
+  <div class="ratio-big" id="ccRatio">— <small>: 1</small></div>
+  <div class="wcag-grid">
+    <div class="wcag" id="ccAAN"><span>AA · normal text <span class="hint">≥ 4.5:1</span></span><span class="verdict">—</span></div>
+    <div class="wcag" id="ccAAL"><span>AA · large text <span class="hint">≥ 3:1</span></span><span class="verdict">—</span></div>
+    <div class="wcag" id="ccAAAN"><span>AAA · normal text <span class="hint">≥ 7:1</span></span><span class="verdict">—</span></div>
+    <div class="wcag" id="ccAAAL"><span>AAA · large text <span class="hint">≥ 4.5:1</span></span><span class="verdict">—</span></div>
+  </div>
+  <div class="contrast-preview" id="ccPreview">
+    <div class="large" id="ccPreviewLarge">Large text preview (24px bold)</div>
+    <div class="normal" id="ccPreviewNormal">Normal text preview — The quick brown fox jumps over the lazy dog. 0123456789</div>
+  </div>
+</div>
+  </section>
+
+  <section class="section">
+    <div class="two-col">
+      <div>
+        <h2>How to use Contrast Checker</h2>
+        <ol class="steps">
+          <li><span>Pick or type a text colour and a background colour (hex values like #1f2937 or #fff).</span></li>
+          <li><span>Read the contrast ratio and the four WCAG pass/fail results.</span></li>
+          <li><span>Check the live preview to see how the pair actually looks.</span></li>
+          <li><span>If it fails, click <strong>Auto-fix text to pass AA</strong> to nudge the text colour just enough to reach 4.5:1.</span></li>
+        </ol>
+      </div>
+      <div>
+        <h2>FAQ</h2>
+        <div class="faq">
+          <details open><summary>What is a contrast ratio?</summary><p>It compares the relative luminance of the text colour and the background colour on a scale from 1:1 to 21:1. Black on white is 21:1, the highest possible.</p></details>
+          <details><summary>What do WCAG AA and AAA require?</summary><p>WCAG AA needs 4.5:1 for normal text and 3:1 for large text (18pt or 14pt bold and above). AAA needs 7:1 for normal text and 4.5:1 for large text.</p></details>
+          <details><summary>Which algorithm is used?</summary><p>The standard WCAG 2.x relative luminance formula with sRGB linearisation — the same calculation used by accessibility auditing tools.</p></details>
+          <details><summary>Does auto-fix change my background?</summary><p>No. It only adjusts the text colour, blending it toward black or white by the smallest amount that reaches 4.5:1 with your background.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Related free tools</h2>
+    <div class="related">
+        <a href="../password-generator/index.html"><span aria-hidden="true">🔐</span>Password Generator</a>
+        <a href="../markdown-to-html/index.html"><span aria-hidden="true">📝</span>Markdown to HTML</a>
+        <a href="../case-converter/index.html"><span aria-hidden="true">🔤</span>Case Converter</a>
+    </div>
+  </section>
+
+<!-- AdSense slot placeholder (activate only after approval): <ins class="adsbygoogle" data-ad-client="ca-pub-8891008381559704" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins> — the AdSense script is intentionally not loaded in this static build. -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../../index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg></span><span class="brand-name">Kit<span>Spark</span></span></a>
+        <p>Free, fast, privacy-first browser tools for developers, writers, designers and everyday work. Nothing you type leaves your device.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="../../tools/json-formatter/index.html">JSON Formatter</a></li>
+          <li><a href="../../tools/word-counter/index.html">Word Counter</a></li>
+          <li><a href="../../tools/password-generator/index.html">Password Generator</a></li>
+          <li><a href="../../tools/url-base64-encoder/index.html">URL &amp; Base64 Encoder</a></li>
+          <li><a href="../../tools/regex-tester/index.html">Regex Tester</a></li>
+          <li><a href="../../tools/resume-ats-matcher/index.html">ATS Resume Matcher</a></li>
+          <li><a href="../../tools/timestamp-converter/index.html">Timestamp Converter</a></li>
+          <li><a href="../../tools/case-converter/index.html">Case Converter</a></li>
+          <li><a href="../../tools/color-contrast-checker/index.html">Contrast Checker</a></li>
+          <li><a href="../../tools/markdown-to-html/index.html">Markdown to HTML</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../../about/index.html">About</a></li>
+          <li><a href="../../privacy/index.html">Privacy Policy</a></li>
+          <li><a href="../../terms/index.html">Terms of Use</a></li>
+          <li><a href="../../index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 BH Studio · KitSpark. All tools are free to use, as-is.</span>
+      <span class="badge private"><span class="dot"></span>100% private — runs locally in your browser</span>
+    </div>
+  </div>
+</footer>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>
