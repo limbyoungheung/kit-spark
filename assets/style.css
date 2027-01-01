@@ -445,5 +445,22 @@ table.matches td.mono { font-family: var(--mono); overflow-wrap: anywhere; }
   * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
 @media print {
-  .site-header, .site-footer, .theme-toggle, .toolbar { display: none; }
+  .site-header, .site-footer, .theme-toggle, .toolbar, .bh-crosslink { display: none; }
 }
+
+/* BH Studio crosslink (1:1 → Gumroad #18 Minimalist 2027 Daily Focus & Habit Planner, $6).
+   Class-based instead of inline styles because tool pages forbid style="" attributes. */
+.bh-crosslink {
+  margin: 28px auto 8px;
+  max-width: 1080px;
+  padding: 18px 20px;
+  border: 1px solid rgba(128, 128, 128, .35);
+  border-radius: 14px;
+  background: rgba(128, 128, 128, .07);
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+.bh-crosslink .bh-k { margin: 0 0 6px; font-size: 0.75rem; letter-spacing: .08em; text-transform: uppercase; opacity: .7; }
+.bh-crosslink .bh-t { margin: 0 0 6px; font-size: 1.06rem; }
+.bh-crosslink .bh-t a { color: inherit; }
+.bh-crosslink p { margin: 0; }
